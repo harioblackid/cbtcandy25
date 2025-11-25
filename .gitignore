@@ -1,0 +1,9 @@
+/vendor
+.env
+*.sql
+writable/logs/
+writable/cache/
+writable/session/
+writable/uploads/
+writable/debugbar/
+writable/patches/
